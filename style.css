@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Arial", sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  max-width: 360px;
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.subtext {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  position: relative;
+  height: 120px;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #ccc;
+  position: absolute;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 💕 Hearts Animation */
+.hearts::before,
+.hearts::after {
+  content: "💋 💖 💘 💞 💋";
+  position: absolute;
+  font-size: 30px;
+  animation: floatUp 3s infinite ease-in-out;
+}
+
+.hearts::after {
+  animation-delay: 1.5s;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-120px);
+  }
+}
